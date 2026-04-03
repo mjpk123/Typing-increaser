@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Test</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/4a3b1f73a2.js" crossorigin="anonymous"></script>
+  improve Typing
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #0f172a;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .box {
+            width: 90%;
+            max-width: 800px;
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .top {
+            margin-bottom: 15px;
+        }
+
+        .limits-box {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 10px;
+        }
+
+        .limit a {
+            margin: 5px;
+            padding: 5px 10px;
+            border-radius: 5px;
+            text-decoration: none;
+            color: white;
+            background: #334155;
+        }
+
+        .limit a:hover {
+            background: #475569;
+        }
+
+        .yellow {
+            background: #facc15 !important;
+            color: black !important;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin: 15px 0;
+        }
+
+        .stat-name {
+            font-size: 14px;
+        }
+
+        .details {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .text-display {
+            background: #0f172a;
+            padding: 15px;
+            border-radius: 10px;
+            min-height: 100px;
+            line-height: 2;
+            margin-bottom: 10px;
+        }
+
+        .text-display span {
+            margin-right: 5px;
+            font-size: 18px;
+        }
+
+        .correct {
+            color: #22c55e;
+        }
+
+        .wrong {
+            color: #ef4444;
+        }
+
+        .current {
+            color: #facc15;
+        }
+
+        .text-input {
+            width: 90%;
+            padding: 10px;
+            border-radius: 8px;
+            border: none;
+            outline: none;
+            font-size: 16px;
+        }
+
+        .restart-button {
+            margin-top: 15px;
+        }
+
+        #restartBtn {
+            font-size: 20px;
+            color: white;
+            background: #3b82f6;
+            padding: 10px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        #restartBtn:hover {
+            background: #2563eb;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+
+        <div class="top">
+            <h1 id="heading" class="yellow">Typing Speed Test</h1>
+
+            <div class="limits-box">
+                <div class="limit">
+                    <a id="thirty">30s</a>
+                    <a id="sixty">60s</a>
+                </div>
+
+                <div class="limit">
+                    <a id="beg">Beginner</a>
+                    <a id="pro">Pro</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="stats">
+            <div>
+                <div id="timeName" class="stat-name yellow">Time</div>
+                <div id="time" class="details">30</div>
+            </div>
+
+            <div>
+                <div id="cwName" class="stat-name yellow">CW</div>
+                <div id="cw" class="details">0</div>
+            </div>
+        </div>
+
+        <div class="text-display" id="textDisplay"></div>
+
+        <div>
+            <textarea id="textInput" class="text-input" placeholder="Start typing here..."></textarea>
+        </div>
+
+        <div class="restart-button">
+            <a id="restartBtn">
+                <i class="fas fa-redo"></i>
+            </a>
+        </div>
+
+    </div>
+
+    <!-- JS FILE -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
